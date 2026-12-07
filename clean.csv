@@ -1,0 +1,14 @@
+date,category,description,amount,payment_method
+2026-11-01,Groceries,Supermarket,1250.0,UPI
+2026-11-02,Transport,Bus pass,450.0,UPI
+2026-11-03,Food,Lunch,220.0,Cash
+2026-11-04,Utilities,Electricity bill,980.0,Online
+2026-11-05,Groceries,Vegetables,620.0,Cash
+2026-11-06,Transport,Auto fare,180.0,UPI
+2026-11-07,Entertainment,Movie ticket,350.0,Card
+2026-11-08,Food,Dinner,220.0,UPI
+2026-11-09,Utilities,Mobile recharge,299.0,Online
+2026-11-10,Health,Pharmacy,540.0,UPI
+2026-11-11,Groceries,Monthly staples,1800.0,Card
+2026-11-12,Entertainment,Music subscription,149.0,Online
+2026-11-13,Transport,Train ticket,760.0,Online
